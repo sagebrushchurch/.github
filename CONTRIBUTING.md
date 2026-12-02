@@ -38,6 +38,7 @@ Answer this question: **Is this repo for a critical or production system?**
 ## 4. Add Standard Files
 
 - [ ] `README.md` — describe the project, how to run it, and who maintains it.
+- [ ] `AGENTS.md` or `.github/copilot-instructions.md` — document repo-specific conventions for AI coding agents (see `knowledgebase-TOC/coding-practices.md` for org-wide rules).
 - [ ] `.gitignore` — add appropriate ignores for the language/framework.
 - [ ] Any relevant CI/CD workflow files under `.github/workflows/`.
 

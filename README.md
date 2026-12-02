@@ -9,6 +9,7 @@ This repository contains organization-wide documentation, defaults, and guidelin
 | [Repository Organization](docs/repo-organization.md) | How to structure repos, teams, and access control |
 | [Branching Strategy](docs/branching-strategy.md) | Branch naming, protection rules, and deployment workflows |
 | [Contributing](CONTRIBUTING.md) | Quick-start checklist for creating a new repository |
+| [Knowledgebase TOC](https://github.com/sagebrushchurch/knowledgebase-TOC) *(private)* | Central index of internal knowledge bases and org-wide coding/agent practices |
 
 ## Quick Summary
 
